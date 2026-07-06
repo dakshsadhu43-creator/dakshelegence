@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sale &amp; Rent — DAKSH ELEGENCE</title>
+<meta name="description" content="Browse properties for sale and rent from DAKSH ELEGENCE — villas, homes, and commercial spaces built and managed by our own construction team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .filter-bar{display:flex;gap:12px;margin-bottom:44px;flex-wrap:wrap;}
+  .filter-btn{
+    font-family:var(--mono);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
+    padding:10px 20px;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--steel);
+    transition:.2s;
+  }
+  .filter-btn.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .prop-card{background:var(--paper);border:1px solid var(--line);}
+  .prop-tag{position:absolute;top:14px;left:14px;font-family:var(--mono);font-size:11px;padding:5px 10px;text-transform:uppercase;}
+  .prop-tag.sale{background:var(--brass);color:#1a1408;}
+  .prop-tag.rent{background:var(--blueprint);color:var(--paper);}
+  .prop-specs{display:flex;gap:14px;font-family:var(--mono);font-size:12px;color:var(--steel);margin-top:10px;}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a href="index.html" class="logo"><b>DAKSH ELEGENCE</b><span>Construction &amp; Realty</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="sale-rent.html">Sale &amp; Rent</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Get a Quote</a>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="blueprint-grid"></div>
+  <div class="wrap">
+    <div class="eyebrow">Property desk</div>
+    <h1>Buy, sell, or rent — properties we know inside out.</h1>
+    <p class="lead">Every listing below was either built or renovated by our own team, so we can speak to the structure, not just the square footage.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Listings</button>
+      <button class="filter-btn" data-filter="sale">For Sale</button>
+      <button class="filter-btn" data-filter="rent">For Rent</button>
+    </div>
+
+    <div id="prop-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;">
+
+      <div class="prop-card reveal" data-type="sale">
+        <div style="position:relative;">
+          <img src="https://images.unsplash.com/photo-1757359056339-22968344cce6?auto=format&fit=crop&w=900&q=80" alt="Modern luxury home with large windows at dusk">
+          <span class="prop-tag sale">For Sale</span>
+        </div>
+        <div style="padding:20px;">
+          <h3 style="font-size:18px;">Dusk Villa, Bopal</h3>
+          <p style="font-size:14px;margin-bottom:0;">Independent villa with a double-height living room and private garden.</p>
+          <div class="prop-specs"><span>4 BHK</span><span>3200 sqft</span><span>₹2.4 Cr</span></div>
+        </div>
+      </div>
+
+      <div class="prop-card reveal" data-type="rent">
+        <div style="position:relative;">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="White concrete modern building under blue sky">
+          <span class="prop-tag rent">For Rent</span>
+        </div>
+        <div style="padding:20px;">
+          <h3 style="font-size:18px;">Concrete House, SG Highway</h3>
+          <p style="font-size:14px;margin-bottom:0;">Minimal concrete-and-glass home, move-in ready with modular kitchen.</p>
+          <div class="prop-specs"><span>3 BHK</span><span>2100 sqft</span><span>₹48,000/mo</span></div>
+        </div>
+      </div>
+
+      <div class="prop-card reveal" data-type="sale">
+        <div style="position:relative;">
+          <img src="https://images.unsplash.com/photo-1635006459494-c9b9665a666e?auto=format&fit=crop&w=900&q=80" alt="Modern house with a walkway leading to entrance">
+          <span class="prop-tag sale">For Sale</span>
+        </div>
+        <div style="padding:20px;">
+          <h3 style="font-size:18px;">Walkway Residence, Thaltej</h3>
+          <p style="font-size:14px;margin-bottom:0;">Contemporary five-bedroom home with a landscaped entrance walk.</p>
+          <div class="prop-specs"><span>5 BHK</span><span>4100 sqft</span><span>₹3.1 Cr</span></div>
+        </div>
+      </div>
+
+      <div class="prop-card reveal" data-type="rent">
+        <div style="position:relative;">
+          <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80" alt="Modern home with swimming pool">
+          <span class="prop-tag rent">For Rent</span>
+        </div>
+        <div style="padding:20px;">
+          <h3 style="font-size:18px;">Poolside Home, Prahladnagar</h3>
+          <p style="font-size:14px;margin-bottom:0;">Furnished home with a private pool, ideal for families or corporate lease.</p>
+          <div class="prop-specs"><span>4 BHK</span><span>3500 sqft</span><span>₹85,000/mo</span></div>
+        </div>
+      </div>
+
+      <div class="prop-card reveal" data-type="sale">
+        <div style="position:relative;">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80" alt="Grey concrete building near a swimming pool">
+          <span class="prop-tag sale">For Sale</span>
+        </div>
+        <div style="padding:20px;">
+          <h3 style="font-size:18px;">Grey Court, Satellite</h3>
+          <p style="font-size:14px;margin-bottom:0;">Two-storey home with exposed concrete facade and rooftop terrace.</p>
+          <div class="prop-specs"><span>4 BHK</span><span>2900 sqft</span><span>₹2.1 Cr</span></div>
+        </div>
+      </div>
+
+      <div class="prop-card reveal" data-type="rent">
+        <div style="position:relative;">
+          <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=900&q=80" alt="White concrete house near green tree">
+          <span class="prop-tag rent">For Rent</span>
+        </div>
+        <div style="padding:20px;">
+          <h3 style="font-size:18px;">Garden House, Vastrapur</h3>
+          <p style="font-size:14px;margin-bottom:0;">Compact family home with a mature garden and covered parking.</p>
+          <div class="prop-specs"><span>3 BHK</span><span>1950 sqft</span><span>₹42,000/mo</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="dark" style="text-align:center;">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center;">Don't see the right fit?</div>
+    <h2 style="max-width:600px;margin:0 auto 24px;">Tell us your requirements — we'll match you with what's coming next.</h2>
+    <a href="contact.html" class="btn brass">Talk to the Property Desk</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="logo"><b>DAKSH ELEGENCE</b><span>Construction &amp; Realty</span></a>
+        <p>Building with precision, finishing with elegance — construction, interiors, and property services under one roof.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sale-rent.html">Sale &amp; Rent</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="foot-links">
+          <li><a href="services.html">Residential Construction</a></li>
+          <li><a href="services.html">Commercial Projects</a></li>
+          <li><a href="services.html">Interior Fit-out</a></li>
+          <li><a href="services.html">Renovation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="foot-links">
+          <li>+91 98765 43210</li>
+          <li>hello@dakshelegence.com</li>
+          <li>Ahmedabad, Gujarat, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Daksh Elegence. All rights reserved.</span>
+      <span>Precision Built — Elegantly Finished</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+<script>
+  document.querySelectorAll('.filter-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var filter = btn.getAttribute('data-filter');
+      document.querySelectorAll('.prop-card').forEach(function(card){
+        var type = card.getAttribute('data-type');
+        card.style.display = (filter === 'all' || filter === type) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

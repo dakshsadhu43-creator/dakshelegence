@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — DAKSH ELEGENCE</title>
+<meta name="description" content="Get in touch with DAKSH ELEGENCE for a construction quote, a site consultation, or to enquire about a property for sale or rent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .field{margin-bottom:20px;}
+  .field label{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--steel);margin-bottom:8px;}
+  .field input, .field select, .field textarea{
+    width:100%;border:1px solid var(--line);background:var(--paper);
+    padding:13px 14px;font-family:var(--body);font-size:15px;color:var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--brass);outline-offset:1px;}
+  .info-card{border:1px solid var(--line-on-dark);padding:22px;margin-bottom:14px;}
+  #form-success{display:none;background:var(--brass);color:#1a1408;padding:16px 18px;font-family:var(--mono);font-size:13px;margin-bottom:20px;}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a href="index.html" class="logo"><b>DAKSH ELEGENCE</b><span>Construction &amp; Realty</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="sale-rent.html">Sale &amp; Rent</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Get a Quote</a>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="blueprint-grid"></div>
+  <div class="wrap">
+    <div class="eyebrow">Get in touch</div>
+    <h1>Let's talk about your site.</h1>
+    <p class="lead">Whether it's a construction quote, a design question, or a property enquiry — send us the details and we'll respond within one business day.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="display:grid;grid-template-columns:1.3fr 1fr;gap:64px;">
+
+    <div class="reveal">
+      <div id="form-success">Thank you — your message has been received. Our team will contact you shortly.</div>
+      <form id="contact-form">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" required placeholder="+91 00000 00000">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" required placeholder="you@email.com">
+        </div>
+        <div class="field">
+          <label for="interest">I'm enquiring about</label>
+          <select id="interest">
+            <option>New construction</option>
+            <option>Renovation</option>
+            <option>Interior fit-out</option>
+            <option>Buying a property</option>
+            <option>Renting a property</option>
+            <option>Selling my property</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your project or requirement"></textarea>
+        </div>
+        <button type="submit" class="btn brass">Send Message</button>
+      </form>
+    </div>
+
+    <div class="reveal">
+      <div class="info-card" style="border-color:var(--line);">
+        <div class="eyebrow">Office</div>
+        <p style="color:var(--ink);margin-bottom:4px;">DAKSH ELEGENCE Studio</p>
+        <p>SG Highway, Ahmedabad, Gujarat, India</p>
+      </div>
+      <div class="info-card" style="border-color:var(--line);">
+        <div class="eyebrow">Phone &amp; Email</div>
+        <p style="color:var(--ink);margin-bottom:4px;">+91 98765 43210</p>
+        <p>hello@dakshelegence.com</p>
+      </div>
+      <div class="info-card" style="border-color:var(--line);">
+        <div class="eyebrow">Site Hours</div>
+        <p style="color:var(--ink);margin-bottom:4px;">Monday – Saturday, 9:30 AM – 6:30 PM</p>
+        <p>Sunday — by appointment only</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="logo"><b>DAKSH ELEGENCE</b><span>Construction &amp; Realty</span></a>
+        <p>Building with precision, finishing with elegance — construction, interiors, and property services under one roof.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sale-rent.html">Sale &amp; Rent</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="foot-links">
+          <li><a href="services.html">Residential Construction</a></li>
+          <li><a href="services.html">Commercial Projects</a></li>
+          <li><a href="services.html">Interior Fit-out</a></li>
+          <li><a href="services.html">Renovation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="foot-links">
+          <li>+91 98765 43210</li>
+          <li>hello@dakshelegence.com</li>
+          <li>Ahmedabad, Gujarat, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Daksh Elegence. All rights reserved.</span>
+      <span>Precision Built — Elegantly Finished</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('form-success').style.display = 'block';
+    this.reset();
+  });
+</script>
+</body>
+</html>
